@@ -1,16 +1,15 @@
-
-The requirements for DeepONet:
+# The requirements for DeepONet:
+# TensorFlow 1.15 officially supports Python 3.5-3.7
 tensorflow==1.15
 py-pde==0.13.3
 numpy
 scipy==1.4.1
 matplotlib
-sklearn
+scikit-learn
 
-The requirements for Transolver, NORM and NORM++:
+# The requirements for Transolver, NORM and NORM++:
 torch ≥ 2.7.0+cu128
 numpy
 scipy
-math
 timm
 einops
